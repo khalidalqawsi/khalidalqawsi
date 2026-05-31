@@ -1,31 +1,17 @@
-# Hi there 👋, I'm Khalid Alqawsi  
+# Khalid Alqawsi
 
-💻 Computer Science Student at Albukhary International University, Malaysia  
-🌍 Aspiring to continue studies in Europe  
-📚 Interested in **Artificial Intelligence, Cybersecurity, and Software Development**  
+Computer Science student at Albukhary International University, Malaysia.
+Graduating October 2027.
 
----
-
-## 🔧 Technologies & Tools  
-- **Languages**: C++, Python, Java  
-- **Other Tools**: Git, GitHub, Linux, Cisco Packet Tracer  
+My work sits at the intersection of Arabic NLP and AI security.
 
 ---
 
-## 📌 Featured Projects  
-- [BankSystem](https://github.com/khalidalqawsi/BankSystem) – A simple banking system built in C++  
-
-
----
-
-## 🌱 Currently Learning  
-- Data Structures & Algorithms  
-- Databases  
-- C#  
-- German 🇩🇪  
+## Languages & Tools
+Python · C++ · Java · Git · Linux
 
 ---
 
-## 📫 Connect with Me  
-- [LinkedIn](https://linkedin.com/in/khalidalqawsi)  
-- [Email](mailto:your-email@example.com)  
+## Connect
+[LinkedIn](https://linkedin.com/in/khalidalqawsi) · 
+[ORCID](https://orcid.org/0009-0006-0769-5935)
